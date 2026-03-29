@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+
+<div class="card">
+    <p class="label">Atmospheric Report</p>
+    <h1>Sky<span>Cast</span></h1>
+
+    <div class="input-group">
+        <input type="text" id="city" placeholder="Enter city name…" autocomplete="off" />
+    </div>
+    <button onclick="getweather()" id="button">Get Weather</button>
+    <p class="hint">or press Enter</p>
+
+    <div class="error" id="error">City not found. Try another name.</div>
+
+    <div class="divider" id="divider" style="display:none"></div>
+
+    <div class="weather-result" id="weather-result">
+        <div class="city-name" id="city-name"></div>
+        <div class="weather-desc" id="weather-desc"></div>
+        <div class="temp-row">
+            <div class="temp-big" id="temp"></div>
+            <div class="temp-unit">°C</div>
+        </div>
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-label">Feels</div>
+                <div class="stat-value" id="feels"></div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Humidity</div>
+                <div class="stat-value" id="humidity"></div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Wind</div>
+                <div class="stat-value" id="wind"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="apifetch.js"></script>
+</body>
+</html>
